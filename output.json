@@ -956,7 +956,9 @@
 				{
 					"source_rule_name": "no-unexpected-multiline",
 					"source_link": "https://eslint.org/docs/latest/rules/no-unexpected-multiline",
-					"state": "missing"
+					"biome_rule_name": "noMisleadingLineBreaks",
+					"biome_link": "https://biomejs.dev/linter/rules/no-misleading-line-breaks/javascript",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "no-unmodified-loop-condition",
@@ -1489,7 +1491,9 @@
 				{
 					"source_rule_name": "init-declarations",
 					"source_link": "https://typescript-eslint.io/rules/init-declarations",
-					"state": "missing"
+					"biome_rule_name": "noUnassignedVariables",
+					"biome_link": "https://biomejs.dev/linter/rules/no-unassigned-variables/javascript",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "max-params",
@@ -1894,6 +1898,11 @@
 					"state": "same"
 				},
 				{
+					"source_rule_name": "no-unsafe-operand",
+					"source_link": "https://typescript-eslint.io/rules/no-unsafe-operand",
+					"state": "missing"
+				},
+				{
 					"source_rule_name": "no-unsafe-return",
 					"source_link": "https://typescript-eslint.io/rules/no-unsafe-return",
 					"biome_rule_name": "noUnsafeReturn",
@@ -1911,6 +1920,11 @@
 					"biome_rule_name": "noUnsafeUnaryMinus",
 					"biome_link": "https://biomejs.dev/linter/rules/no-unsafe-unary-minus/javascript",
 					"state": "same"
+				},
+				{
+					"source_rule_name": "no-unused-destructure-type-properties",
+					"source_link": "https://typescript-eslint.io/rules/no-unused-destructure-type-properties",
+					"state": "missing"
 				},
 				{
 					"source_rule_name": "no-unused-expressions",
@@ -2108,12 +2122,16 @@
 				{
 					"source_rule_name": "promise-function-async",
 					"source_link": "https://typescript-eslint.io/rules/promise-function-async",
-					"state": "missing"
+					"biome_rule_name": "useAsyncPromiseFunction",
+					"biome_link": "https://biomejs.dev/linter/rules/use-async-promise-function/javascript",
+					"state": "inspired"
 				},
 				{
 					"source_rule_name": "related-getter-setter-pairs",
 					"source_link": "https://typescript-eslint.io/rules/related-getter-setter-pairs",
-					"state": "missing"
+					"biome_rule_name": "noMismatchedAccessorTypes",
+					"biome_link": "https://biomejs.dev/linter/rules/no-mismatched-accessor-types/javascript",
+					"state": "inspired"
 				},
 				{
 					"source_rule_name": "require-array-sort-compare",
@@ -3968,7 +3986,9 @@
 				{
 					"source_rule_name": "consistent-empty-array-spread",
 					"source_link": "https://github.com/sindresorhus/eslint-plugin-unicorn/blob/main/docs/rules/consistent-empty-array-spread.md",
-					"state": "missing"
+					"biome_rule_name": "noMismatchedArraySpreadFallback",
+					"biome_link": "https://biomejs.dev/linter/rules/no-mismatched-array-spread-fallback/javascript",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "consistent-existence-index-check",
@@ -4116,7 +4136,9 @@
 				{
 					"source_rule_name": "max-nested-calls",
 					"source_link": "https://github.com/sindresorhus/eslint-plugin-unicorn/blob/main/docs/rules/max-nested-calls.md",
-					"state": "missing"
+					"biome_rule_name": "noExcessiveNestedCalls",
+					"biome_link": "https://biomejs.dev/linter/rules/no-excessive-nested-calls/javascript",
+					"state": "inspired"
 				},
 				{
 					"source_rule_name": "name-replacements",
@@ -4197,7 +4219,9 @@
 				{
 					"source_rule_name": "no-array-reverse",
 					"source_link": "https://github.com/sindresorhus/eslint-plugin-unicorn/blob/main/docs/rules/no-array-reverse.md",
-					"state": "missing"
+					"biome_rule_name": "noArrayReverse",
+					"biome_link": "https://biomejs.dev/linter/rules/no-array-reverse/javascript",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "no-array-sort",
@@ -4332,7 +4356,9 @@
 				{
 					"source_rule_name": "no-declarations-before-early-exit",
 					"source_link": "https://github.com/sindresorhus/eslint-plugin-unicorn/blob/main/docs/rules/no-declarations-before-early-exit.md",
-					"state": "missing"
+					"biome_rule_name": "noDeclarationsBeforeEarlyExit",
+					"biome_link": "https://biomejs.dev/linter/rules/no-declarations-before-early-exit/javascript",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "no-document-cookie",
@@ -4358,7 +4384,9 @@
 				{
 					"source_rule_name": "no-duplicate-logical-operands",
 					"source_link": "https://github.com/sindresorhus/eslint-plugin-unicorn/blob/main/docs/rules/no-duplicate-logical-operands.md",
-					"state": "missing"
+					"biome_rule_name": "noDuplicateLogicalOperands",
+					"biome_link": "https://biomejs.dev/linter/rules/no-duplicate-logical-operands/javascript",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "no-duplicate-loops",
@@ -4397,8 +4425,8 @@
 				{
 					"source_rule_name": "no-for-each",
 					"source_link": "https://github.com/sindresorhus/eslint-plugin-unicorn/blob/main/docs/rules/no-for-each.md",
-					"biome_rule_name": "noArrayForEach",
-					"biome_link": "https://biomejs.dev/linter/rules/no-array-for-each/javascript",
+					"biome_rule_name": "noForEach",
+					"biome_link": "https://biomejs.dev/linter/rules/no-for-each/javascript",
 					"state": "inspired"
 				},
 				{
@@ -4986,7 +5014,9 @@
 				{
 					"source_rule_name": "no-useless-coercion",
 					"source_link": "https://github.com/sindresorhus/eslint-plugin-unicorn/blob/main/docs/rules/no-useless-coercion.md",
-					"state": "missing"
+					"biome_rule_name": "noUselessTypeConversion",
+					"biome_link": "https://biomejs.dev/linter/rules/no-useless-type-conversion/javascript",
+					"state": "inspired"
 				},
 				{
 					"source_rule_name": "no-useless-collection-argument",
@@ -5008,7 +5038,9 @@
 				{
 					"source_rule_name": "no-useless-continue",
 					"source_link": "https://github.com/sindresorhus/eslint-plugin-unicorn/blob/main/docs/rules/no-useless-continue.md",
-					"state": "missing"
+					"biome_rule_name": "noUselessContinue",
+					"biome_link": "https://biomejs.dev/linter/rules/no-useless-continue/javascript",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "no-useless-delete-check",
@@ -9036,7 +9068,9 @@
 				{
 					"source_rule_name": "require-expose",
 					"source_link": "https://eslint.vuejs.org/rules/require-expose",
-					"state": "missing"
+					"biome_rule_name": "useVueExpose",
+					"biome_link": "https://biomejs.dev/linter/rules/use-vue-expose/javascript",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "require-macro-variable-name",
@@ -9437,7 +9471,9 @@
 				{
 					"source_rule_name": "components-return-once",
 					"source_link": "https://github.com/solidjs-community/eslint-plugin-solid/tree/main/packages/eslint-plugin-solid/docs/components-return-once.md",
-					"state": "missing"
+					"biome_rule_name": "noSolidEarlyReturn",
+					"biome_link": "https://biomejs.dev/linter/rules/no-solid-early-return/javascript",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "event-handlers",
@@ -10365,7 +10401,9 @@
 				{
 					"source_rule_name": "no-multiple-h1",
 					"source_link": "https://github.com/eslint/markdown/blob/main/./docs/rules/no-multiple-h1.md",
-					"state": "missing"
+					"biome_rule_name": "useSingleTopLevelHeading",
+					"biome_link": "https://biomejs.dev/linter/rules/use-single-top-level-heading/markdown",
+					"state": "inspired"
 				},
 				{
 					"source_rule_name": "no-reference-like-urls",
@@ -10727,7 +10765,9 @@
 				{
 					"source_rule_name": "prefer-web-first-assertions",
 					"source_link": "https://github.com/mskelton/eslint-plugin-playwright/tree/main/docs/rules/prefer-web-first-assertions.md",
-					"state": "missing"
+					"biome_rule_name": "usePlaywrightWebFirstAssertions",
+					"biome_link": "https://biomejs.dev/linter/rules/use-playwright-web-first-assertions/javascript",
+					"state": "inspired"
 				},
 				{
 					"source_rule_name": "require-annotation-reason",
@@ -10916,27 +10956,37 @@
 				{
 					"source_rule_name": "no-boolean-key",
 					"source_link": "https://ota-meshi.github.io/eslint-plugin-yml/rules/./no-boolean-key.html",
-					"state": "missing"
+					"biome_rule_name": "noYamlBooleanKeys",
+					"biome_link": "https://biomejs.dev/linter/rules/no-yaml-boolean-keys/yaml",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "no-empty-document",
 					"source_link": "https://ota-meshi.github.io/eslint-plugin-yml/rules/./no-empty-document.html",
-					"state": "missing"
+					"biome_rule_name": "noEmptySource",
+					"biome_link": "https://biomejs.dev/linter/rules/no-empty-source/yaml",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "no-empty-key",
 					"source_link": "https://ota-meshi.github.io/eslint-plugin-yml/rules/./no-empty-key.html",
-					"state": "missing"
+					"biome_rule_name": "noYamlEmptyMapKeys",
+					"biome_link": "https://biomejs.dev/linter/rules/no-yaml-empty-map-keys/yaml",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "no-empty-mapping-value",
 					"source_link": "https://ota-meshi.github.io/eslint-plugin-yml/rules/./no-empty-mapping-value.html",
-					"state": "missing"
+					"biome_rule_name": "noYamlEmptyMapValues",
+					"biome_link": "https://biomejs.dev/linter/rules/no-yaml-empty-map-values/yaml",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "no-empty-sequence-entry",
 					"source_link": "https://ota-meshi.github.io/eslint-plugin-yml/rules/./no-empty-sequence-entry.html",
-					"state": "missing"
+					"biome_rule_name": "noYamlEmptySequenceEntries",
+					"biome_link": "https://biomejs.dev/linter/rules/no-yaml-empty-sequence-entries/yaml",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "no-tab-indent",
@@ -11369,7 +11419,9 @@
 				{
 					"source_rule_name": "svg-require-viewbox",
 					"source_link": "https://html-eslint.org/docs/rulesrules/svg-require-viewbox",
-					"state": "missing"
+					"biome_rule_name": "useSvgViewBox",
+					"biome_link": "https://biomejs.dev/linter/rules/use-svg-view-box/html",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "use-baseline",
@@ -11482,7 +11534,9 @@
 				{
 					"source_rule_name": "require-form-method",
 					"source_link": "https://html-eslint.org/docs/rulesrules/require-form-method",
-					"state": "missing"
+					"biome_rule_name": "useFormMethod",
+					"biome_link": "https://biomejs.dev/linter/rules/use-form-method/html",
+					"state": "same"
 				},
 				{
 					"source_rule_name": "require-frame-title",
